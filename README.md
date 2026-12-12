@@ -46,6 +46,14 @@ At NTU's Convection and Precipitation Laboratory, I investigated whether radar s
 
 This 2024 project demonstrates research and data-analysis experience; I do not claim agentic AI use in the original project.
 
+### 5. Glauber Monte Carlo model in Python — collaborative computational physics
+
+**Monte Carlo simulation · NumPy · Scientific modeling · Literature comparison**
+
+In a pre-university team research project, I coauthored a manuscript describing a Python/NumPy implementation of the Glauber Monte Carlo model for heavy-ion collision geometry. My contributions were literature review and implementation of the Woods–Saxon nuclear-density model. The team compared simulated participant, collision and shape distributions with established model results and explored a candidate event-shape metric across up to one million simulated events. The comparisons were qualitative; the project is presented as historical collaborative research rather than verified agentic AI use.
+
+[Read the research summary and methodological limitations](https://github.com/DevonWDH/glauber-monte-carlo-research)
+
 ---
 
 These projects reflect complementary interests: making scientific hypotheses testable and designing software that makes intermediate choices and evidence visible. This portfolio contains only selected work prepared for public sharing; additional research examples may be added over time.
