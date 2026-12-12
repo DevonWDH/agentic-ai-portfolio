@@ -50,7 +50,7 @@ This 2024 project demonstrates research and data-analysis experience; I do not c
 
 **Monte Carlo simulation · NumPy · Scientific modeling · Literature comparison**
 
-In a pre-university team research project, I coauthored a manuscript describing a Python/NumPy implementation of the Glauber Monte Carlo model for heavy-ion collision geometry. My contributions were literature review and implementation of the Woods–Saxon nuclear-density model. The team compared simulated participant, collision and shape distributions with established model results and explored a candidate event-shape metric across up to one million simulated events. The comparisons were qualitative; the project is presented as historical collaborative research rather than verified agentic AI use.
+In a pre-university team research project, I coauthored a manuscript describing a Python/NumPy implementation of the Glauber Monte Carlo model for heavy-ion collision geometry. My contributions were literature review and implementation of the Woods–Saxon nuclear-density model. The team compared simulated participant, collision and shape distributions with established model results and explored a candidate event-shape metric across up to one million simulated events. The comparisons were qualitative. The project was developed before the widespread adoption of GPT-based tools and did not use GPT or agentic AI.
 
 [Read the research summary and methodological limitations](https://github.com/DevonWDH/glauber-monte-carlo-research)
 
