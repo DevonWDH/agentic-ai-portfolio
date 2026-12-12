@@ -1,8 +1,8 @@
 # Agentic AI portfolio · Devon (Dihuan) Wang
 
-I study Physics and Data Science at UC Berkeley. I'm interested in agentic AI as a practical instrument for scientific discovery and product engineering: a human sets the objective, steers and inspects the work, and makes the final decisions. These are selected examples of my collaboration with Codex in research and software development.
+I study Physics and Data Science at UC Berkeley. I'm interested in agentic AI as a practical instrument for scientific discovery and product engineering: a human sets the objective, steers and inspects the work, and makes the final decisions. These are selected examples of my collaboration with Codex in research and software development, alongside scientific research that demonstrates the workflows I want to help improve.
 
-## Selected work
+## Agentic AI in practice
 
 ### 1. Agent-assisted experimental troubleshooting — semiconductor Hall effect
 
@@ -16,7 +16,15 @@ The measurements did not provide sufficient evidence to distinguish a logging pr
 
 ![Hall effect diagnostic result](https://raw.githubusercontent.com/DevonWDH/hall-effect-agent-case-study/main/hall_voltage.png)
 
-### 2. Weekend Field Guide — agent-assisted product engineering
+### 2. Solar spectroscopy — collaborative scientific computing
+
+**Optical instrumentation · FITS image processing · Calibration · Statistical inference**
+
+In a Physics 111B experiment, my lab partner and I characterized a CMOS detector and calibrated a spectrograph using emission features from four gas lamps. Codex assisted with data reduction, visualization, and analysis; we inspected the outputs and maintained responsibility for the scientific conclusions. The calibration's high R² masked substantial residuals, and the limitations of the available observations prevented a physical solar-temperature claim.
+
+[Explore the experimental workflow, original figures, and reproducible calibration fit](https://github.com/DevonWDH/solar-spectroscopy-research)
+
+### 3. Weekend Field Guide — agent-assisted product engineering
 
 **Product design · JavaScript · Live data integration · Iteration and deployment**
 
@@ -25,6 +33,18 @@ I used Codex to prototype, critique, and iterate on a student-oriented weekend e
 The resulting application provides editable itineraries with estimated costs, travel times, source links, and route directions. The planning engine is deterministic; Codex was the development collaborator, not a runtime LLM.
 
 [Try the live demo](https://weekend-field-guide-bay-area.devonwang9.chatgpt.site/) · [Explore the source and tests](https://github.com/DevonWDH/weekend-field-guide)
+
+## Scientific research
+
+### 4. Investigating Taipei afternoon thunderstorms — National Taiwan University
+
+**Atmospheric science · Literature review · Dual-polarization radar · Python/Py-ART**
+
+At NTU's Convection and Precipitation Laboratory, I investigated whether radar signatures reported in a 2015 thunderstorm case study appeared in two later events from the TAHOPE field experiment. My comparison of radar and ground rainfall observations also highlighted limitations of an empirical precipitation-estimation relation.
+
+[Read the research summary and view original radar visualizations](https://github.com/DevonWDH/taipei-thunderstorm-research)
+
+This 2024 project demonstrates research and data-analysis experience; I do not claim agentic AI use in the original project.
 
 ---
 
